@@ -1,0 +1,81 @@
+
+<!-- SVG Filter for Glass Distortion -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="test.css">
+    <title>Document</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>    
+</head>
+<body>
+    <svg style="display: none">
+        <filter id="glass-distortion">
+            <feTurbulence type="turbulence" baseFrequency="0.008" numOctaves="2" result="noise" />
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="77" />
+        </filter>
+    </svg>
+    <div class="glass-form">
+        <div class="glass-filter"></div>
+        <div class="glass-overlay"></div>
+        <div class="glass-content">
+            <div class="form-container login active">
+            <h3>Login</h3>
+            <form>
+                <div class="form-group">
+                <i class="fas fa-envelope"></i>
+                <input type="email" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                <i class="fas fa-lock"></i>
+                <input type="password" placeholder="Password" required>
+                </div>
+                <button type="submit">Sign In</button>
+            </form>
+            <p class="form-switch">Don't have an account? <a href="#" class="switch-to-register">Register</a></p>
+            </div>
+            
+            <div class="form-container register">
+            <h3>Register</h3>
+            <form>
+                <div class="form-group">
+                <i class="fas fa-user"></i>
+                <input type="text" placeholder="Username" required>
+                </div>
+                <div class="form-group">
+                <i class="fas fa-envelope"></i>
+                <input type="email" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                <i class="fas fa-lock"></i>
+                <input type="password" placeholder="Password" required>
+                </div>
+                <div class="form-group">
+                <i class="fas fa-lock"></i>
+                <input type="password" placeholder="Confirm Password" required>
+                </div>
+                <button type="submit">Sign Up</button>
+            </form>
+            <p class="form-switch">Already have an account? <a href="#" class="switch-to-login">Login</a></p>
+            </div>
+        </div>
+    </div>
+    <!-- <div class="gradient-bg">
+        <div class="gradients-container">
+            <div class="g1">
+            </div>
+            <div class="g2">
+            </div>
+            <div class="g3">
+            </div>
+            <div class="g4">
+            </div>
+            <div class="g5">
+            </div>
+        </div>
+    </div> -->
+    <script src="test.js" defer></script>    
+</body>
+</html>
